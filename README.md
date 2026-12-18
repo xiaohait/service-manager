@@ -35,6 +35,18 @@ python3 -m venv --system-site-packages .venv
 .venv/bin/python -m pytest tests/ -q
 ```
 
+## 打包与安装（.deb）
+
+```bash
+bash packaging/build-deb.sh    # 产物 dist/service-manager_<版本>_amd64.deb
+sudo apt-get install -y ./dist/service-manager_1.0.0-1_amd64.deb
+```
+
+- 安装后从应用菜单启动「系统服务管理器」，或终端运行 `service-manager`。
+- 安装树：`/opt/service-manager/`（代码 + run.sh + data/hardblock.txt）、`/usr/bin/service-manager` 启动器、应用菜单条目。
+- 开机自启功能不受影响：selfstart 仍写 `<安装根>/run.sh`（包内保留了 run.sh）。
+- 卸载：`sudo apt remove service-manager`（用户配置 `~/.config/service-manager*` 保留）。
+
 ## 当前进度
 
 > 更新于 2026-12-18。里程碑定义与验收标准见 DESIGN.md §8；宿主集成测试流程见 §9.2。

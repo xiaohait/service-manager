@@ -1,6 +1,6 @@
 [project]
 name = "service-manager"
-version = "0.1.0"
+version = "1.0.0"
 description = "Linux 系统服务管理器：扫描并管理系统级/用户级 systemd 服务（GTK4 桌面应用）"
 readme = "README.md"
 requires-python = ">=3.12"
