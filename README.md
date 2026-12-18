@@ -14,6 +14,10 @@ systemd services** — scan, start/stop/restart, autostart, batch operations,
 failure notifications, audit log, tray, light/dark themes. Install the `.deb`
 or run `./run.sh` from a clone.
 
+![主窗口（暗色主题）](docs/screenshot-main.webp)
+
+![扫描对话框](docs/screenshot-scan.webp)
+
 ## 特性
 
 - **双 scope 管理** —— 系统级与用户级服务同窗管理；扫描对话框按 scope 分组，面板同时显示 unit 名与自定义别名。
