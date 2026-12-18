@@ -4,15 +4,17 @@
 自动扫描、勾选纳入面板、实时状态、启停/重启、开机自启管理、失败桌面通知、
 操作审计、托盘常驻、亮暗主题。
 
+> 🐧 **仅支持 Linux**：应用依赖 systemd / D-Bus / GTK4，Windows 与 macOS 不适用。
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Platform](https://img.shields.io/badge/platform-Linux%20·%20systemd-lightgrey)
 ![Package](https://img.shields.io/badge/package-.deb-orange)
 
 **English**: A GTK4/libadwaita desktop app for managing local **system and user
-systemd services** — scan, start/stop/restart, autostart, batch operations,
-failure notifications, audit log, tray, light/dark themes. Install the `.deb`
-or run `./run.sh` from a clone.
+systemd services** (**Linux only**) — scan, start/stop/restart, autostart, batch
+operations, failure notifications, audit log, tray, light/dark themes. Install
+the `.deb` or run `./run.sh` from a clone.
 
 > 🤖 本项目由 [DSH（DeepSeek Harness）](https://github.com/deepseek-ai/deepseek-harness) 智能体平台 + [Strata](https://github.com/Niko1221/Strata) / qwen4-35b-a3b 模型开发——
 > 设计、编码、测试、打包、发布全流程 AI 辅助完成，详见 [开发方式](#开发方式)。
@@ -56,7 +58,7 @@ cd service-manager
 ./run.sh
 ```
 
-### 运行要求
+### 运行要求（仅 Linux）
 
 - Linux + systemd ≥ 254（在 Ubuntu 26.04 / systemd 259 上开发验收）
 - GNOME 或兼容 XDG 桌面（Wayland / X11）；托盘需 AppIndicator 扩展
