@@ -14,7 +14,7 @@ systemd services** — scan, start/stop/restart, autostart, batch operations,
 failure notifications, audit log, tray, light/dark themes. Install the `.deb`
 or run `./run.sh` from a clone.
 
-> 🤖 本项目由 **DSH（DeepSeek Harness）智能体平台 + strata / qwen4-35b-a3b 模型** 开发——
+> 🤖 本项目由 [DSH（DeepSeek Harness）](https://github.com/deepseek-ai/deepseek-harness) 智能体平台 + [Strata](https://github.com/Niko1221/Strata) / qwen4-35b-a3b 模型开发——
 > 设计、编码、测试、打包、发布全流程 AI 辅助完成，详见 [开发方式](#开发方式)。
 
 ![主窗口（暗色主题）](docs/screenshot-main.webp)
@@ -152,8 +152,8 @@ service_manager/
 
 本项目是一次 **AI 智能体全流程开发** 实践：
 
-- **平台**：DSH（DeepSeek Harness）智能体开发平台
-- **模型**：strata + qwen4-35b-a3b
+- **平台**：[DSH（DeepSeek Harness）](https://github.com/deepseek-ai/deepseek-harness) 智能体开发平台
+- **模型**：[Strata](https://github.com/Niko1221/Strata) 推理引擎 + qwen4-35b-a3b 模型（本地运行）
 - **流程**：需求讨论 → 设计文档（[DESIGN.md](DESIGN.md)，D-Bus 接口签名均在目标机实测验证）→ 按里程碑编码（M1-M4）→ 229 项单元测试 + 18 项宿主会话集成测试 → 人工宿主验收 → `.deb` 打包 → GitHub Release
 
 分工上，AI 智能体承担设计、编码、自动化测试与文档撰写；开发者负责需求决策、真机手工验收与发布。
