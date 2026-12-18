@@ -1,5 +1,7 @@
 # 系统服务管理器（service-manager）
 
+> 仓库：<https://github.com/xiaohait/service-manager>（私有）
+
 管理本机 systemd **系统级** 与 **用户级** 服务的 GTK4 桌面应用：自动扫描、勾选纳入面板、
 查看状态、启动/停止/重启、设置/取消自启动、托盘常驻、亮暗主题。
 
