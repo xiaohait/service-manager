@@ -14,6 +14,9 @@ systemd services** — scan, start/stop/restart, autostart, batch operations,
 failure notifications, audit log, tray, light/dark themes. Install the `.deb`
 or run `./run.sh` from a clone.
 
+> 🤖 本项目由 **DSH（DeepSeek Harness）智能体平台 + strata / qwen4-35b-a3b 模型** 开发——
+> 设计、编码、测试、打包、发布全流程 AI 辅助完成，详见 [开发方式](#开发方式)。
+
 ![主窗口（暗色主题）](docs/screenshot-main.webp)
 
 ![扫描对话框](docs/screenshot-scan.webp)
@@ -144,6 +147,17 @@ service_manager/
 1. `python -m pytest tests/ -p no:warnings` 全绿；
 2. UI 改动在真实桌面会话（GNOME/Wayland 或 X11）验证；
 3. 涉及 systemd D-Bus 行为的改动，请在 PR 中说明实测环境（systemd 版本）。
+
+## 开发方式
+
+本项目是一次 **AI 智能体全流程开发** 实践：
+
+- **平台**：DSH（DeepSeek Harness）智能体开发平台
+- **模型**：strata + qwen4-35b-a3b
+- **流程**：需求讨论 → 设计文档（[DESIGN.md](DESIGN.md)，D-Bus 接口签名均在目标机实测验证）→ 按里程碑编码（M1-M4）→ 229 项单元测试 + 18 项宿主会话集成测试 → 人工宿主验收 → `.deb` 打包 → GitHub Release
+
+分工上，AI 智能体承担设计、编码、自动化测试与文档撰写；开发者负责需求决策、真机手工验收与发布。
+宿主相关的坑（如 systemd 259 `GetUnit` 语义、libadwaita 1.9 的 `AdwWindow` 约束）均经实测定位并留档于设计文档。
 
 ## 技术基础
 
