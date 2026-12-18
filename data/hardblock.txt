@@ -1,0 +1,24 @@
+# 系统服务管理器 · 硬屏蔽清单 v0（规则见 DESIGN.md §4.1 / 附录 A）
+# 语法：# 注释；prefix:<前缀> 前缀匹配；exact:<unit 名> 精确匹配
+# 命中的 unit 在扫描清单中可见但灰置，不可勾选进管理面板。
+
+# ---- systemd 核心组件（停了系统就坏了）----
+prefix:systemd-
+exact:dbus.service
+prefix:getty@
+prefix:user@
+prefix:session-
+
+# ---- 显示管理器（停了直接掉桌面）----
+prefix:gdm
+exact:sddm.service
+exact:lightdm.service
+
+# ---- 网络 / 远程通道（防误断）----
+exact:NetworkManager.service
+exact:ssh.service
+
+# ---- 可选：默认不屏蔽，去掉注释即纳入硬屏蔽 ----
+#prefix:libvirt
+#prefix:docker
+#prefix:lxc

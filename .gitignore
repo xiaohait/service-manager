@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# 虚拟环境（宿主用 --system-site-packages 自建）
+.venv/
+
+# 临时产物
+*.log
+*.tmp
